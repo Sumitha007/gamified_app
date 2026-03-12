@@ -1,0 +1,59 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# ======================
+# Databases
+# ======================
+*.db
+*.sqlite3
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# AI / RAG Data
+# ======================
+vector_db/
+data/vector_db/
+data/vector_db_ollama/
+data/theory_cache/
+
+# Large datasets
+data/ncert_pdfs/
+
+# ======================
+# Node / React
+# ======================
+node_modules/
+frontend/node_modules/
+
+# Build files
+dist/
+build/
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Editor settings
+# ======================
+.vscode/
+.idea/
